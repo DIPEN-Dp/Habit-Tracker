@@ -1,24 +1,24 @@
 import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { HabitProvider } from './contexts/HabitContext';
 import Layout from './components/Layout';
-import Header from './components/Header';
-import AddHabitForm from './components/AddHabitForm';
-import HabitList from './components/HabitList';
-import SummaryCard from './components/SummaryCard';
-import WeeklyOverview from './components/WeeklyOverview';
-import Inspiration from './components/Inspiration';
+import Dashboard from './pages/Dashboard';
+import HabitsPage from './pages/HabitsPage';
+import AnalyticsPage from './pages/AnalyticsPage';
 
 function App() {
   return (
     <HabitProvider>
-      <Layout>
-        <Header />
-        <Inspiration />
-        <SummaryCard />
-        <AddHabitForm />
-        <HabitList />
-        <WeeklyOverview />
-      </Layout>
+      <Router>
+        <Layout>
+          <Routes>
+            <Route path="/" element={<Dashboard />} />
+            <Route path="/habits" element={<HabitsPage />} />
+            <Route path="/analytics" element={<AnalyticsPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </Layout>
+      </Router>
     </HabitProvider>
   );
 }

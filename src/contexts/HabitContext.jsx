@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
-import { startOfDay, format, isSameDay, subDays } from 'date-fns';
+import { startOfDay, format, subDays } from 'date-fns';
 
 const HabitContext = createContext();
 
@@ -83,8 +83,6 @@ export const HabitProvider = ({ children }) => {
         const isCompletedToday = habit.completedDates.includes(todayStr);
 
         // Calculate Streak
-        // Sort dates descending
-        const sortedDates = [...habit.completedDates].sort((a, b) => new Date(b) - new Date(a));
         let streak = 0;
 
         // If completed today, start counting from today.
