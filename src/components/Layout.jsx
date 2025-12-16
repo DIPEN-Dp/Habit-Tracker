@@ -1,10 +1,8 @@
 import React from 'react';
-import { useHabits } from '../contexts/HabitContext';
 import clsx from 'clsx';
 import Sidebar from './Sidebar';
 
 const Layout = ({ children }) => {
-    const { theme } = useHabits();
 
     return (
         <div className={clsx(
