@@ -28,7 +28,7 @@ const Header = () => {
                 aria-label="Toggle theme"
             >
                 {theme === 'dark' ? (
-                    <Sun className="w-5 h-5 text-amber-400" />
+                    <Sun className="w-5 h-5 text-yellow-400" />
                 ) : (
                     <Moon className="w-5 h-5 text-slate-600" />
                 )}

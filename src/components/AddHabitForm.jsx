@@ -29,7 +29,7 @@ const AddHabitForm = () => {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Add a new habit..."
-                        className="w-full pl-4 pr-14 py-4 rounded-2xl border-none bg-white dark:bg-slate-800 shadow-sm focus:shadow-md focus:ring-2 focus:ring-primary-500 transition-all text-slate-700 dark:text-slate-200 placeholder-slate-400 text-lg"
+                        className="w-full pl-4 pr-14 py-4 rounded-2xl border-none bg-white dark:bg-white/5 shadow-sm focus:shadow-md focus:ring-2 focus:ring-primary-500 transition-all text-slate-700 dark:text-slate-200 placeholder-slate-400 text-lg backdrop-blur-sm"
                     />
                     <button
                         type="submit"

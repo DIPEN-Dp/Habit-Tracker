@@ -22,13 +22,13 @@ const Inspiration = () => {
     }, []);
 
     return (
-        <div className="bg-gradient-to-r from-amber-50 to-orange-50 dark:from-slate-800 dark:to-slate-800/50 p-6 rounded-2xl mb-8 border border-amber-100 dark:border-slate-700 relative overflow-hidden group hover:shadow-md transition-shadow">
-            <div className="absolute top-0 right-0 -mt-2 -mr-2 text-amber-500/10 dark:text-amber-500/5">
+        <div className="bg-gradient-to-r from-slate-50 to-blue-50 dark:from-white/5 dark:to-white/10 p-6 rounded-2xl mb-8 border border-slate-100 dark:border-white/5 backdrop-blur-md relative overflow-hidden group hover:shadow-md transition-all duration-300 dark:hover:bg-white/10">
+            <div className="absolute top-0 right-0 -mt-2 -mr-2 text-primary-500/10 dark:text-primary-500/5">
                 <Quote size={100} strokeWidth={4} />
             </div>
 
             <div className="relative z-10">
-                <div className="flex items-center gap-2 mb-2 text-amber-600 dark:text-amber-400 font-bold uppercase text-xs tracking-wider">
+                <div className="flex items-center gap-2 mb-2 text-primary-600 dark:text-primary-400 font-bold uppercase text-xs tracking-wider">
                     <Quote size={14} />
                     <span>Daily Inspiration</span>
                 </div>

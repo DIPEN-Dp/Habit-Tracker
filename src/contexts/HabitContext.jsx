@@ -117,6 +117,15 @@ export const HabitProvider = ({ children }) => {
         return { streak, isCompletedToday };
     };
 
+    const moveHabit = (oldIndex, newIndex) => {
+        setHabits((items) => {
+            const result = Array.from(items);
+            const [removed] = result.splice(oldIndex, 1);
+            result.splice(newIndex, 0, removed);
+            return result;
+        });
+    };
+
     return (
         <HabitContext.Provider value={{
             habits,
@@ -124,6 +133,7 @@ export const HabitProvider = ({ children }) => {
             deleteHabit,
             toggleHabit,
             getHabitStats,
+            moveHabit, // Export moveHabit
             theme,
             toggleTheme
         }}>
